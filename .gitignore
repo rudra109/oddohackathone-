@@ -9,8 +9,6 @@ build/
 *.tsbuildinfo
 
 # Environment variables - NEVER commit these
-.env
-.env.local
 .env.*.local
 backend/.env
 
@@ -27,8 +25,8 @@ npm-debug.log*
 Thumbs.db
 
 # IDE
-.vscode/settings.json
 .idea/
 
 # Uploads
 uploads/
+config.bat
